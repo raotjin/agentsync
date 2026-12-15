@@ -1,0 +1,32 @@
+{
+  "name": "agentsync-profile",
+  "version": "0.1.0",
+  "description": "Local-first profiles for syncing coding-agent instructions, skills and settings",
+  "type": "module",
+  "bin": {
+    "agentsync": "src/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "src",
+    "docs"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/sync.test.js",
+    "check": "node --check src/cli.js && node --check src/core.js && node --check src/files.js && node --check src/transaction.js",
+    "pack:smoke": "node test/pack.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raotjin/agentsync.git"
+  },
+  "dependencies": {
+    "jsonc-parser": "3.3.1",
+    "proper-lockfile": "4.1.2",
+    "smol-toml": "1.9.1",
+    "yaml": "2.9.1"
+  }
+}
